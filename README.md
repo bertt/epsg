@@ -68,7 +68,7 @@ For deprecated/vendor-specific variants of the Web Mercator projection (e.g. Goo
 | Albania               | 2462 (Albanian 1987 / Gauss-Kruger zone 4); 6870 (ETRS89-ALB [KRGJSH] / Albania TM 2010); 6962 (ETRS89-ALB [KRGJSH] / Albania LCC 2010) | 5777 (Durres height) | — |
 | Austria               | 31287 (MGI / Austria Lambert, projected)         | 5778 (GHA height)                        | 9501 (MGI + EVRF2000 Austria height) |
 | Belarus               | — (no EPSG-registered CRS; WGS84/UTM used in practice) | — | — |
-| Belgium               | 31370 (BD72 / Belgian Lambert 72, projected)     | 5710 (Ostend height)                     | 6190 (BD72 / Belgian Lambert 72 + Ostend height) |
+| Belgium               | 3812 (ETRS89 / Belgian Lambert 2008, projected); ~~31370 (BD72 / Belgian Lambert 72, projected)~~ deprecated | 5710 (Ostend height) | 8370 (ETRS89 / Belgian Lambert 2008 + Ostend height); ~~6190 (BD72 / Belgian Lambert 72 + Ostend height)~~ deprecated |
 | Bosnia and Herzegovina| 10329 (ETRS89-BIH [BH_ETRS89] / TM, projected)   | —                                        | — |
 | Bulgaria              | 7801 (ETRS89-BGR [BGS2005] / CCS2005, projected) | 9669 (BGS2005 height)                    | — |
 | Croatia               | 3765 (ETRS89-HRV [HTRS96] / Croatia TM, projected) | 5610 (HVRS71 height)                   | — |
